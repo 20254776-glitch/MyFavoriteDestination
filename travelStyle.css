@@ -1,0 +1,58 @@
+body{
+    background-color:rgb(146, 204, 146);
+    font-family: verdana;
+    text-align: center;
+}
+header{
+    font-family: georgia;
+    background-color:rgb(200, 252, 200);
+    color:darkgreen;
+    padding: 1.5%;
+}
+header p{
+    background-color:rgb(200, 252, 200) ;
+}
+nav{
+    text-align: center;
+    word-spacing:15px;
+    margin-top: 30px;
+}
+nav :hover{
+    color:rgb(253, 78, 78);
+}
+body #home{
+    margin-top: 2%;
+    margin-bottom: 1.5%;
+    background-color:rgb(200, 252, 200);
+    padding: 0.5%;
+
+}
+body #attractions{
+    margin-top: 2%;
+    margin-bottom: 1.5%;
+    background-color:rgb(200, 252, 200);
+    padding: 0.5%;
+    border: 2px solid black;
+}
+body #food{
+    margin-top: 2%;
+    margin-bottom: 2%;
+    background-color:rgb(200, 252, 200);
+    padding: 0.5%;
+    border: 2px solid black;
+}
+body #contact{
+    margin-top: 2%;
+    margin-bottom: 1.5%;
+    background-color:rgb(200, 252, 200);
+    padding: 0.5%;
+    border: 2px solid black;
+}
+body #project, li{
+    list-style-type: none;
+}
+footer{
+    text-align: center;
+    background-color:rgb(119, 168, 127);
+    font-size: smaller;
+}
